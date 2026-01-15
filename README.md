@@ -41,7 +41,7 @@ Before setting up our CI/CD magic, let’s get the project ready by cloning the 
 Start by cloning the DevSecOps project repo that contains our pre-configured `docker-compose.yaml` and helper scripts:
 
 ```bash
-git clone https://github.com/NotHarshhaa/DevOps-Projects/tree/master/DevOps-Project-39/cicd-jenkins
+git clone https://github.com/Abhishek-Kumar-Rai5/Secured-CI-CD-Pipelines.git
 cd cicd-jenkins
 ```
 
@@ -912,7 +912,7 @@ pipeline {
     stages {
         stage('SCM Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/NotHarshhaa/devops-projects.git'
+                git branch: 'main', url: 'https://github.com/Abhishek-Kumar-Rai5/Secured-CI-CD-Pipelines.git'
             }
         }
 
@@ -1047,7 +1047,7 @@ Before using the pipeline, **replace the following placeholders** with your own 
 
 * rjshk013 → your actual Docker Hub username
 
-* [`https://github.com/`](https://github.com/rjshk013/devops-projects)`rjshk013/devops-projects.git` → use the provided repo or your own cloned GitHub repo
+* [`https://github.com/`](https://github.com/Abhishek-Kumar-Rai5/Secured-CI-CD-Pipelines.git)`https://github.com/Abhishek-Kumar-Rai5/Secured-CI-CD-Pipelines.git` → use the provided repo or your own cloned GitHub repo
 
 * user@172.18.0.1-Replace with your host username & ip
 
@@ -1180,7 +1180,7 @@ Press enter or click to view image in full size
 
 🗂️ You can find the **complete source code, Jenkinsfile, Docker Compose setup, and scripts** used in this article right here:
 
-👉 [**GitHub — Wanderlust 3-Tier DevSecOps CI/CD Project**](https://github.com/NotHarshhaa/DevOps-Projects/tree/master/DevOps-Project-39)
+👉 [**GitHub — Secured CI/CD Pipelines**](https://github.com/Abhishek-Kumar-Rai5/Secured-CI-CD-Pipelines.git)
 
 ## **✅ Conclusion: Your DevSecOps Lab Is Now Live 🚀**
 
@@ -1209,20 +1209,3 @@ And the best part? You did it all with **zero cloud cost** — 100% open-source,
 * 📦 Explore Kubernetes and Helm for container orchestration
 
 This setup isn’t just a tutorial — it’s a **launchpad** into real-world DevOps workflows. Now you’re equipped to experiment, expand, and evolve your own **secure software delivery system** 🔐💻
-
-## 🛠️ **Author & Community**
-
-This project is crafted by [**Harshhaa**](https://github.com/NotHarshhaa) 💡.  
-I’d love to hear your feedback! Feel free to share your thoughts.
-
----
-
-### 📧 **Connect with me:**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshhaa-vardhan-reddy) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NotHarshhaa) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/prodevopsguy) [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/notharshhaa) [![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@prodevopsguy)
-
----
-
-### 📢 **Stay Connected**
-
-![Follow Me](https://imgur.com/2j7GSPs.png)
